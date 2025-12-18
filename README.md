@@ -1,4 +1,4 @@
-# Hi there, I'm Matias 👋
+# Hi, I'm Matias 👋
 
 ### 🚀 Backend-Focused Full-Stack Developer | .NET & NestJS (NodeJs)
 *I architect scalable APIs, secure authentication systems, and high-performance web applications.*
@@ -9,7 +9,7 @@
 
 - 🔭 I’m currently working on **Enterprise ERP Systems & Scalable Architectures**
 - 🌱 I’m constantly refining my skills in **Microservices & Advanced System Design**
-- 🤝 I’m looking to collaborate on **Complex Backend Projects (.NET / Node.js)**
+- 🤝 I’m looking to collaborate on **Complex Backend Projects (.NET / NestJS /Node.js)**
 - 💬 Ask me about **Database Optimization, Clean Architecture, & API Security**
 - ⚡ **Fun Fact:** I recently led a data migration of **millions of records** for a government transport system without a single data loss!
 
