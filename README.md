@@ -7,7 +7,7 @@
 
 ### 🧐 About Me
 
-- 🔭 I’m currently working on **Enterprise ERP Systems & Scalable Architectures**
+- 🔭 I’m currently working on **Enterprise ERP Systems**
 - 🌱 I’m constantly refining my skills in **Microservices & Advanced System Design**
 - 🤝 I’m looking to collaborate on **Complex Backend Projects (.NET / NestJS /Node.js)**
 - 💬 Ask me about **Database Optimization, Clean Architecture, & API Security**
