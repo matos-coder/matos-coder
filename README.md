@@ -1,23 +1,25 @@
 # Hi, I'm Matias 👋
 
-### 🚀 Backend-Focused Full-Stack Developer | .NET & NestJS (NodeJs)
-*I architect scalable APIs, secure authentication systems, and high-performance web applications.*
+### 🚀 Backend-Focused Full-Stack Developer | Java Spring Boot, .NET & NestJS (Node.js)
+*I build scalable APIs, secure authentication systems, and fintech backends for payments and mobile wallets.*
 
 ---
 
 ### 🧐 About Me
 
-- 🔭 I’m currently working on **Enterprise ERP Systems**
-- 🌱 I’m constantly refining my skills in **Microservices & Advanced System Design**
-- 🤝 I’m looking to collaborate on **Complex Backend Projects (.NET / NestJS /Node.js)**
+- 🔭 I’m currently working on **Fintech Systems: Payment Gateway & Mobile Wallet (Java / Spring Boot)**
+- 🌱 I’m constantly refining my skills in **Spring Boot, Microservices & Advanced System Design**
+- 🤝 I’m looking to collaborate on **Complex Backend & Fintech Projects (Spring Boot / .NET / NestJS)**
 - 💬 Ask me about **Database Optimization, Clean Architecture, & API Security**
-- ⚡ **Fun Fact:** I recently led a data migration of **millions of records** for a government transport system without a single data loss!
+- ⚡ **Fun Fact:** I led a data migration of **millions of records** for a government transport system without a single data loss!
 
 ---
 
 ### 🛠 Languages & Tools
 
 <p align="left">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
   <img src="https://img.shields.io/badge/.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
   <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
@@ -30,6 +32,7 @@
   <br>
   <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 </p>
 
@@ -39,6 +42,10 @@
 
 | Project | Stack | Impact |
 | :--- | :--- | :--- |
+| **Payment Gateway** *(in progress)* | Java, Spring Boot WebFlux, PostgreSQL | 💳 Backend for merchant payments with JWT-secured APIs. |
+| **Mobile Wallet (USSD)** | Java, Spring Boot | 📱 USSD integration connecting mobile users to wallet services. |
+| **E-Commerce Platform** | NestJS, Kafka, Microservices | 🛒 Event-driven services for pricing, inventory, reservations & support. |
+| **AI Agent Training & Evaluation** | Kubernetes, DevOps | 🤖 Designed backend & DevOps scenarios to train and evaluate frontier AI agents. |
 | **Regional TMS (ERP)** | .NET Core, Angular, MSSQL | 🚀 Managed 5M+ user records & automated tax valuations. |
 | **Tourism Portal (AATC)** | Next.js, Strapi, Tailwind | ⚡ Sub-second load times & SEO optimization. |
 
@@ -57,18 +64,3 @@
     <img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" />
   </a>
 </p>
-
-<!--
-**matos-coder/matos-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
